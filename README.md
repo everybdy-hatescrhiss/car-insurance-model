@@ -1,7 +1,3 @@
-# car-insurance-model
-
-
-
 # Car Insurance Claim Prediction: A Dual-Model Approach
 
 This project implements a complete machine learning workflow to tackle two primary objectives in the car insurance domain:
@@ -89,6 +85,16 @@ A key highlight of this project is the use of Scikit-learn's `Pipeline` and `Col
 - **Test Set MAE**: **$3,556**
 - The model provides a solid estimate of claim amounts, with an average prediction error of around $3,556.
 
+## Project structure
+
+```
+.
+├── notebooks/
+│   └── car_insurance_claims_prediction.ipynb   # Full workflow: EDA, preprocessing, both models
+└── data/
+    └── car_insurance_claim.csv                  # Source dataset
+```
+
 ## Requirements
 
 To run this project, you need Python 3 and the following packages:
@@ -98,8 +104,12 @@ pip install pandas numpy scikit-learn matplotlib seaborn statsmodels xgboost cat
 
 ## How to Run
 1.  Ensure you have all the required libraries installed.
-2.  Place the `car_insurance_claim.csv` file in the appropriate directory.
-3.  Execute the Python script or run the cells in the Jupyter Notebook. The script will perform all steps from data loading to model evaluation and print the final results.
+2.  Open `notebooks/car_insurance_claims_prediction.ipynb` in Jupyter.
+3.  Run the cells in order. The notebook performs all steps from data loading to model evaluation and prints the final results.
+
+## Author
+
+Built by [Khutso Sentsho](https://github.com/everybdyhateschrisss) - data engineer and consultant.
 
 ## Key Libraries Used
 - **Data Manipulation**: `pandas`, `numpy`
